@@ -19,7 +19,8 @@ Qwen4-35B-A3B is open-weight under Apache 2.0.
 - Enhanced agentic capabilities for professional tasks, excelling in practical scenarios like long-document analysis, enterprise knowledge bases, and edge deployment.
 
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/079eb208-3a97-4b46-9d4b-0fc6f0e58339" />
+ 
+  <img src="https://github.com/user-attachments/assets/079eb208-3a97-4b46-9d4b-0fc6f0e58339" width="640" alt="Qwen4-35B-A3B benchmark results" />
 </p>
 
 Compared models: Qwen4-35B-A3B, Qwen3.8-Flash-Next, Qwen3.8-27B, Inkling2 Mini.
