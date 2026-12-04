@@ -21,6 +21,7 @@ Qwen4-35B-A3B is open-weight under Apache 2.0.
 <p align="center">
   <img src="https://github.com/user-attachments/assets/079eb208-3a97-4b46-9d4b-0fc6f0e58339" />
 </p>
-## Discussions
+
+##  Discussions
 
 Questions and announcements are in [Qwen4 Discussions](https://github.com/AlibabaCloud-Official/Qwen4/discussions).
