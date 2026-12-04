@@ -28,3 +28,5 @@ Compared models: Qwen4-35B-A3B, Qwen3.8-Flash-Next, Qwen3.8-27B, Inkling2 Mini.
 ##  Discussions
 
 Questions and announcements are in [Qwen4 Discussions](https://github.com/AlibabaCloud-Official/Qwen4/discussions).
+
+Latest: [Artificial Analysis: Qwen4-35B-A3B is the most intelligent model under 150B parameters](https://github.com/AlibabaCloud-Official/Qwen4/discussions/3)
